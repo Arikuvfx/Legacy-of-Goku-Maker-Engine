@@ -1,7 +1,7 @@
 # Legacy-of-Goku-Maker-Engine
 This is a WIP LOG Series Maker Engine with the goal to have an easy engine to use to make fan games of the Legacy of Goku Series, developed by Ariku but being an open source project.
 
-Version 4.0.0
+Version 0.4.0
 ```
 Changes/Additions:
 - So many things but I only remember the latest which is basically getting the gameplay to match the originals as close as possible 
